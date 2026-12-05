@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+<ellipse cx="180" cy="198" rx="172" ry="18" fill="#fff"/>
+<defs><clipPath id="d"><path d="M30 196A150 150 0 0 1 330 196Z"/></clipPath></defs>
+<path d="M30 196A150 150 0 0 1 330 196Z" fill="#eef8ff"/>
+<g clip-path="url(#d)" stroke="#b7d6ea" stroke-width="3" fill="none"><path d="M0 160H360M0 124H360M0 88H360M0 58H360"/><path d="M70 160V196"/><path d="M130 160V196"/><path d="M190 160V196"/><path d="M250 160V196"/><path d="M310 160V196"/><path d="M100 124V160"/><path d="M160 124V160"/><path d="M220 124V160"/><path d="M280 124V160"/><path d="M130 88V124"/><path d="M190 88V124"/><path d="M250 88V124"/><path d="M160 58V88"/><path d="M200 58V88"/></g>
+<path d="M30 196A150 150 0 0 1 330 196Z" fill="none" stroke="#b7d6ea" stroke-width="4"/>
+<path d="M226 198V152A40 40 0 0 1 306 152V198Z" fill="#e3f2fc" stroke="#b7d6ea" stroke-width="4"/>
+<path d="M242 198V156A24 24 0 0 1 290 156V198Z" fill="#23406a"/>
+<path d="M60 150C80 100 120 70 170 62" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+</svg>

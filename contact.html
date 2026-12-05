@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — CLAUSHOP</title>
+  <meta name="description" content="Contact CLAUSHOP by email, Facebook or Instagram.">
+  <meta name="theme-color" content="#8b1e2d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">🎄 Christmas Sale is on · Deck the halls for less</div>
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="index.html" class="logo" aria-label="CLAUSHOP home">CLAU<span>SHOP</span><i aria-hidden="true">❄</i></a>
+      <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+      <button class="cart-btn" id="cartOpen" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+<main id="main">
+    <section class="page-hero">
+      <img class="ph-tree l" src="assets/art/tree.svg" alt="" aria-hidden="true">
+      <img class="ph-tree r" src="assets/art/tree.svg" alt="" aria-hidden="true">
+      <div class="wrap">
+        <p class="eyebrow">Say hello</p>
+        <h1>Contact Us</h1>
+        <p>Questions, bulk orders or gift ideas? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact">
+          <a class="c-card" id="cEmail" href="mailto:claushop@gmail.com"><span class="c-ico">✉️</span><b>Email</b><span>claushop@gmail.com</span></a>
+          <a class="c-card" id="cFb" href="https://www.facebook.com/" target="_blank" rel="noopener"><span class="c-ico">👍</span><b>Facebook</b><span>CLAUSHOP official</span></a>
+          <a class="c-card" id="cIg" href="https://www.instagram.com/claushop/" target="_blank" rel="noopener"><span class="c-ico">📸</span><b>Instagram</b><span>@claushop</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap two">
+        <div>
+          <h2 class="h-left">Send us a message</h2>
+          <form id="msgForm" class="form">
+            <label class="field">Name<input name="name" type="text" required autocomplete="name"></label>
+            <label class="field">Your email<input name="email" type="email" required autocomplete="email"></label>
+            <label class="field">Message<textarea name="msg" rows="5" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="hint left">Opens your email app so you can send it to us.</p>
+          </form>
+        </div>
+        <div>
+          <h2 class="h-left">How to order</h2>
+          <ol class="steps">
+            <li><b>Pick your favorites</b><span>Tap “Buy Now” on any product to add it to your cart.</span></li>
+            <li><b>Send your order</b><span>Open your cart, add your name and address, then send it by email or copy it to Messenger/IG.</span></li>
+            <li><b>We'll confirm</b><span>We reply with payment and shipping details.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <div>
+        <div class="logo foot-logo">CLAU<span>SHOP</span><i aria-hidden="true">❄</i></div>
+        <p class="foot-tag">Where you get your holly jolly Christmas.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Say hello</h4>
+        <a class="fEmail" href="mailto:claushop@gmail.com">claushop@gmail.com</a>
+        <a class="fFb" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a class="fIg" href="https://www.instagram.com/claushop/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> CLAUSHOP | All Rights Reserved</p>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><h3>Your Cart</h3><button id="cartClose" aria-label="Close cart">✕</button></div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><b id="cartTotal">Php 0.00</b></div>
+      <label class="field">Your name<input id="custName" type="text" placeholder="Juan Dela Cruz" autocomplete="name"></label>
+      <label class="field">Delivery address / notes<textarea id="custNote" rows="2" placeholder="Address, contact number, notes"></textarea></label>
+      <button class="btn btn-primary full" id="checkout">Send Order via Email</button>
+      <button class="btn btn-ghost full" id="copyOrder">Copy Order Summary</button>
+      <p class="hint">Opens your email app with your order. We'll reply with payment and shipping details.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
